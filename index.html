@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library Management System</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<button id="menuBtn">☰</button>
+<aside id="sidebar">
+  <h2>📚 LibraryMS</h2>
+  <nav>
+    <a data-page="dashboard">🏠 Dashboard</a>
+    <a data-page="books">📖 Books</a>
+    <a data-page="students">🎓 Students</a>
+    <a data-page="issues">📤 Issue Books</a>
+    <a data-page="returns">📥 Returns</a>
+    <a data-page="fines">💰 Fines</a>
+    <a data-page="reports">📊 Reports</a>
+  </nav>
+</aside>
+<main id="view"></main>
+<div id="toast"></div>
+<div id="modal"><div class="box"><h3 id="mTitle"></h3><form id="mForm" novalidate></form></div></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
